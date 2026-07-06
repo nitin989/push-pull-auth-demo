@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Acme Bank</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Acme Bank</h1>
+    <p class="user-line">Signed in as <code id="userId"></code></p>
+
+    <section id="idle-state">
+      <h2>Card Management</h2>
+      <p>Lost or damaged your card? We'll send you a fresh one.</p>
+      <button id="replace-btn">Replace Card</button>
+    </section>
+
+    <section id="pending-state" class="hidden">
+      <h2>Confirm it's you</h2>
+      <p>We sent a notification to your device. Don't see it? Open the app.</p>
+      <div class="spinner" aria-hidden="true"></div>
+      <p class="muted">Waiting for approval&hellip;</p>
+    </section>
+
+    <section id="result-state" class="hidden">
+      <h2 id="result-heading"></h2>
+      <p id="result-detail" class="muted"></p>
+      <button id="reset-btn">Start Over</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
